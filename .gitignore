@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./public/App.css">
+    <link rel="shortcut icon" href="./images/gtic1.png" type="image/x-icon">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <script src="./js/App.js" defer async></script>
+    <title>JACOBS HOTEL</title>
+</head>
+<body>
+     <!-- nav-bar -->
+      <section class="nav-section">
+              <div class="nav-notification">
+                    <div class="wrapper-notification">
+                        <a href="#" class="login">car<i class="ri-shopping-cart-2-fill"></i></a>
+
+                        <a href="#" class="nav-not-elements">message<i class="ri-chat-1-fill"></i></a>
+                        <div class="car-width">
+                            <span>&times;</span>
+                                  <div class="container-msg">you have 0 message</div>  
+                        </div>
+                        <a href="#" class="nav-not-elements">user acount<i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="car-width card-name">
+                            <span>&times;</span>
+                                  <div class="container-msg">
+                                       <a class="btn-my-profil">account</a>
+                                          <div class="infos">
+                                                      <span class="close">&times;</span>
+                                                      <div class="card-info container">
+                                                             <h2 class="title-in">my account <small>details account</small></h2>
+                                                             <div class="all-myInfos container">
+                                                                <small>firstname: </small>
+                                                                <small>lastname: </small>
+                                                                <small>city: </small>
+                                                                <small>date of birth: </small>
+                                                                <small>phone: </small>
+                                                                <small>nationality: </small>
+                                                                <small>company: </small>
+                                                                <small>address: </small>
+                                                                <small>zip code: </small>
+                                                                <div class="save">
+                                                                    <button class="save-btn">save</button>
+                                                                </div>
+                                                             </div>
+                                                      </div>
+                                          </div>
+                                  </div>  
+                                  <div class="container-msg">
+                                    <a class="btn-list">bookings</a>
+                                        <div class="list-bookings">
+                                                <small class="close2">&times;</small>
+                                                <div class="all-list">
+                                                    <h2 class="title-list">lists boocked rooms</h2>
+                                                    <div class="diff-list">
+                                                        <article>
+                                                            <h5 class="title-article">rooms</h5>
+                                                            <div  class="container-list">hmkdbcjkjwrfnkbwrebfgkrrwbfwr</div>
+                                                        </article>
+                                                        <article>
+                                                            <h5 class="title-article">checkIn</h5>
+                                                        </article>
+                                                        <article>
+                                                            <h5 class="title-article">checkOut</h5>
+                                                        </article>
+                                                        <article>
+                                                            <h5 class="title-article">price</h5>
+                                                        </article>
+                                                        <article>
+                                                            <h5 class="title-article">nights</h5>
+                                                        </article>
+                                                        <article>
+                                                            <h5 class="title-article">amount</h5>
+                                                        </article>
+                                                    </div>
+                                                </div>
+                                        </div>
+                                  </div>  
+                                  <div class="container-msg">
+                                    <a class="btn-my-profil">logout</a>
+                                  </div>  
+                        </div>
+                        <a href="#" class="login"><i class="ri-login-box-fill"></i>login</a>
+                    </div>
+              </div>
+      </section>
+
+       <main class="nav-main">
+              <header class="nav-header">
+                      <div class="nav-first-logo">
+                           <img src="./images/gtic1.png" alt="" class="img-logo">
+                      </div>
+                      <div class="network mb">
+                        <a href=""><img src="./images/fac.png" alt="" class="shut-img"></a>
+                        <a href=""><img src="./images/link.png" alt="" class="shut-img"></a>
+                        <a href=""><img src="./images/wh.png" alt="" class="shut-img"></a>
+                        <a href=""><img src="./images/xx.png" alt="" class="shut-img"></a>
+                   </div>
+                      <nav class="nav-bar">
+                          <ul class="nav-menu flex">
+                            <li class="nav-items">
+                                <a href="" class="nav-links">home</a>
+                            </li>
+                            <li class="nav-items">
+                                <a href="" class="nav-links">home</a>
+                            </li>
+                            <li class="nav-items">
+                                <a href="" class="nav-links">home</a>
+                            </li>
+                            <li class="nav-items">
+                                <a href="" class="nav-links">home</a>
+                            </li>
+                          </ul>
+                      </nav>
+                      
+                      <div class="book">
+                             <a href="" name="valid">book your rooms</a>
+                      </div>
+              </header>
+              <h4 class="booking-title">book your stay</h4>
+              <div class="main-info container">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                   Ducimus tenetur veniam, quos hic dicta quidem esse quisquam dignissimos,
+                   consequatur consequuntur, ex modi. Laborum fuga ut iste inventore, sit dicta obcaecati.
+              </div>
+
+              <div class="flex">
+                 <a class="btn-book1">book now</a>
+              </div>
+
+              <div class="book-you container">
+                    <form  class="form-controls-main" action="" method="post">
+                         <div  class="name-input">
+                              <p>check-in</p>
+                           <div class="contain-input">
+                            <input type="date" name="" id="">
+                           </div>
+                         </div>
+                         <div  class="name-input">
+                              <p>check-out </p>
+                           <div class="contain-input">
+                            <input type="date" name="" id="">
+                           </div>
+                         </div>
+                         <div  class="name-input">
+                              <p>person </p>
+                           <div class="contain-input">
+                            <select name="" id="">
+                                  <option value="">person</option>
+                                  <option value="">1</option>
+                                  <option value="">3</option>
+                                  <option value="">5</option>
+                                  <option value="">5 +</option>
+                            </select>
+                           </div>
+                         </div>
+                         <div  class="name-input">
+                             <p> accomodation</p>
+                           <div class="contain-input">
+                            <select name="" id="">
+                                <option value="">accomodation</option>
+                                <option value="">standart room</option>
+                                <option value="">travelers time</option>
+                                <option value="">bayanihan room</option>
+                            </select>
+                           </div>
+                         </div>
+                         <div  class="name-input">
+                                      <p>click here</p>
+                           <div class="contain-input">
+                            <input type="submit" name="" id="" value="book now">
+                           </div>
+                         </div>
+                    </form>
+                    <!--********** end form submition **************-->
+                    <h2 class="billing">billing details</h2>
+                      <div class="home-car">
+                         <a href="">homeBookings <small>carBooking details</small></a>
+                      </div>
+
+                       <div class="alldetails1">
+                            <div class="subdetail">
+                                <small class="subD1">name:</small>
+                                <small class="subD1">address:</small>
+                                <small class="subD1">phone</small>
+                            </div>
+                            <div class="subdetail">
+                                <small class="subD1">transaction date:</small>
+                                <small class="subD1">transaction id:</small>
+                            </div>
+                       </div>
+
+                       <div class="subdetails2">
+                          <div class="sub-infos">
+                            <small class="rooms1">room</small>
+                              <div class="nav-detail">
+                                <small>arival</small>
+                                <small>departure</small>
+                                <small>price</small>
+                                <small>night(s)</small>
+                                <small>subTotal</small>
+                              </div>
+                          </div>
+                          
+                          <div class="sub-infos">
+                            <small class="rooms1">wing b and ground floor with tv</small>
+                              <div class="nav-detail">
+                                <small>1//1/2025</small>
+                                <small>1/3/2026</small>
+                                <small>$50</small>
+                                <small>00011</small>
+                                <small>50 dollars</small>
+                              </div>
+                          </div>
+                       </div>
+
+                        <div class="container-dollars">
+                                <small>total: $50</small>
+                        </div>
+                        <div class="container-book">
+                                <button class="btn-now">submit your bookings</button>
+                        </div>
+                            
+                       <!-- container -->
+                    </div>
+      </main>
+      
+      
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+:root{
+   --gray-color: #f5f5f5;
+   --white-color: #fff;
+   --textColor: rgba(87, 87, 87, 0.918);
+   --hotelBaColor: #ff1e00;
+   --restorationBaColor: #ff5100;
+   --box-color: rgba(6, 1, 26, 0.918)
+   --box-shadow-color: 0px 5px 12px;
+   --color-navBar:#4e4e4e;
+   --primary-nav: #000211a2;
+   --transparent-back: #00021179;
+   --gray:#cccccc5b;
+   --blue-color: rgb(4, 0, 255)(0, 195, 255);
+}
+
+*{
+ margin: 0;
+ padding: 0;
+ font-family: arial;
+ transition: all .2s linear;
+ scroll-behavior: smooth;
+ outline: none;
+ user-select: none;
+}
+
+body{
+    overflow-x: hidden;
+    color: var(--textColor);
+    background-color: var(--gray-color);
+}
+
+.container{
+    max-width: 1200px;
+    padding: 15px;
+    margin: 5px auto;
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* nav-section */
+
+
+.nav-section{
+    background-color: var(--color-navBar);
+    color: var(--white-color);
+}
+
+.nav-section .nav-notification{
+    display: flex;
+    justify-content: flex-end;
+    height: 7vh;
+}
+ .wrapper-notification .nav-not-elements{
+    text-decoration: none;
+    color: var(--white-color);
+    text-transform: capitalize;
+    cursor: pointer;
+    margin: 2rem;
+}
+ .wrapper-notification .login{
+    margin-right: 2rem;
+    text-decoration: none;
+    color: var(--white-color);
+    text-transform: capitalize;
+    cursor: pointer;
+}
+.car-width{
+    position: absolute;
+    left: 73%;
+    top: 0%;
+    background-color: white;
+    padding: 5rem;
+    width: 200px;
+    opacity: 0;
+    transform: scale(.1);
+}
+
+.car-width.ac{
+    opacity: 1;
+    transform: scale(1);
+}
+
+
+.car-width span{
+    font-size: 2rem;
+    color: var(--textColor);
+    position: absolute;
+    top: 0;
+    right: 5%;
+    cursor: pointer;
+}
+
+
+.car-width .container-msg {
+    color: var(--textColor);
+    text-transform: capitalize;
+    padding: 15px;
+    transition: color .2s ease-in-out;
+    color: var(--textColor);
+    width: 100%;
+}
+
+.car-width .container-msg .btn-my-profil{
+    font-weight: bold;
+    border: 0;
+    color: var(--textColor);
+    transition: color .2s ease-in-out;
+
+}
+.car-width .container-msg .btn-my-profil:hover{
+color: var(--white-color);
+}
+.car-width .container-msg:hover{
+    background-color: var(--hotelBaColor);
+    color: var(--white-color);
+}
+
+.container-msg .infos{
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--primary-nav);
+    left: -62.3rem;
+    top: 0;
+    transform: scale(.1);
+    opacity: 0;
+}
+
+.container-msg .infos.accc{
+    transform: scale(1);
+    opacity: 1;
+}
+
+.infos .close{
+    position: absolute;
+    font-size: 3rem;
+    color: var(--white-color);
+    top: 0;
+}
+.infos .close:hover{
+    transform: rotate(180deg);
+}
+
+.infos .card-info{
+    width: 600px;
+    height: 625px;
+    background-color: var(--white-color);
+    overflow: hidden;
+    scroll-behavior: auto;
+}
+
+ .card-info .title-in{
+    color: var(--textColor);
+    margin: 7px;
+    border-bottom: 2px solid var(--textColor);
+}
+.card-info .title-in small{
+    font-size: .9rem;
+}
+.card-info .all-myInfos{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+   
+}
+.card-info .all-myInfos small{
+    color: var(--textColor);
+    font-size: 1rem;
+    padding: .8rem;
+    border: 1px solid var(--textColor);
+    box-shadow: var(--box-color);
+    margin: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.card-info .all-myInfos .save{
+  display: flex;
+  justify-content: flex-end;
+}
+.card-info .all-myInfos .save-btn{
+  border: 0;
+  padding: 1.1rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  color: var(--white-color);
+  background-color: var(--hotelBaColor);
+  cursor: pointer;
+}
+
+/* list-booking */
+.container-msg .list-bookings{
+    width: 500px;
+    height: 00px;
+    opacity: 0;
+    background-color: var(--white-color);
+   position: absolute;
+   left: -37rem;
+   top: 1rem;
+}
+.container-msg .list-bookings.enable{
+    height: 225px;
+    opacity: 1;
+}
+
+
+.list-bookings .close2{
+    position: absolute;
+    right: 10px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: var(--textColor);
+
+}
+
+.list-bookings .all-list{
+
+}
+
+.list-bookings .all-list .title-list{
+  font-size: 1.7rem;
+  color: var(--textColor);
+  text-transform: capitalize;
+  margin: 1.2rem;
+}
+
+.all-list .diff-list{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+}
+.all-list .diff-list article .title-article{
+    color: var(--textColor);
+    margin: 1.1rem;
+    font-size: .8rem;
+    font-weight: bold;
+}
+
+.all-list .diff-list article .container-list{
+    color: var(--textColor);
+    margin: 1.1rem;
+    font-size: .7rem;
+    text-transform: capitalize;
+    word-wrap: break-word;
+    overflow: hidden;
+    width: 60px;
+    font-weight: bold;
+}
+
+
+
+/* nav-bar */
+ .nav-main{
+    background-image: url(/assets/images/65.jpg);
+    height: 650px;
+    background-size: cover;
+}
+
+ .nav-header{
+  background-color: var(--primary-nav);
+  border-bottom: 3px solid var(--hotelBaColor);
+}
+ .nav-header .nav-first-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-header .nav-first-logo .img-logo{
+    width: 250px;
+}
+.nav-header  .network{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    width: 15%;
+    margin-left: 2rem;
+}
+.nav-header  .network .shut-img{
+    width: 20px;
+    border: 2px solid var(--hotelBaColor);
+    border-radius: 15px;
+}
+.nav-header  .network .shut-img:hover{
+    background-color: var(--hotelBaColor);
+
+}
+
+.nav-header .nav-bar .nav-menu{
+   
+}
+
+.nav-header .nav-bar  .nav-items{
+    list-style-type: none;
+}
+
+.nav-header .nav-bar  .nav-items .nav-links{
+    text-decoration: none;
+    margin-right: 3.5rem;
+    color: var(--white-color);
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+
+.nav-header .book{
+    display: flex;
+    justify-content: flex-end;
+}
+.nav-header .book a{
+    text-decoration: none;
+    background-color: var(--hotelBaColor);
+    padding: 10px;
+    margin: 5px;
+    color: var(--white-color);
+    width: 20%;
+    font-size: 1.5rem;
+    text-transform: capitalize;
+    transition: color .4s;
+}
+
+.nav-header .book a:hover{
+  color: var(--hotelBaColor);
+  background-color: var(--white-color);
+} 
+.nav-main .booking-title{
+    text-align: center;
+    font-family: RAVIE,sans-serif;
+    color: var(--white-color);
+    font-size: 4rem;
+    font-weight: 200;
+    text-transform: uppercase;
+    font-style: italic;
+}
+
+.nav-main .main-info{
+    color: var(--white-color);
+    text-align: center;
+    padding: .8rem;
+    font-size: 1.3rem;
+}
+
+.nav-main .btn-book1{
+    text-decoration: none;
+    color: var(--white-color);
+    background-color: var(--hotelBaColor);
+    padding: 1.5rem;
+    font-weight: bold;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    width:300px;
+    text-align: center;
+}
+
+.nav-main .book-you{
+    width: 1000px;
+    height: auto;
+    background-color: var(--white-color);
+}
+
+/* ******************for container book you************** */
+
+.nav-main .form-controls-main{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 5px;
+}
+
+.form-controls-main input[type="date"]{
+    background-color: var(--gray);
+    border: 0;
+    padding: .8rem;
+    width: 170px;
+    color: var(--textColor);
+}
+.form-controls-main select{
+    background-color: var(--gray);
+    border: 0;
+    padding: .8rem;
+    width: 170px;
+    color: var(--textColor);
+}
+.form-controls-main input[type="submit"]{
+    background-color: var(--hotelBaColor);
+    color: var(--white-color);
+    width: 170px;
+    text-transform: uppercase;
+    padding: .8rem;
+    border: 0;
+    cursor: pointer;
+
+}
+/***************** end design form submition  for reservation***************** */
+
+
+my cdn icon
+
+# mdmmd
+.book-you .container-book-now-- .wrapper2-content{
+    max-width: 370px;
+    margin: 1rem;
+}
+
+.book-you .container-book-now--{
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin: 1rem;
+    margin-left: -45rem;
+}
+
+.book-you .container-book-now-- .wrapper2-content .wrapper-img{
+    width: 370px;
+}
+
+
+.book-you .container-book-now-- .wrapper2-content .wrapper-info2-bottom .title2-ww{
+    font-size: 1rem;
+
+}
+.book-you .container-book-now-- .wrapper2-content .price-button{
+    display: flex;
+    flex-direction: column;
+}
+.book-you .container-book-now-- .wrapper2-content .price-button .cdn2 .ri-checkbox-circle-fill{
+    font-size: 1.3rem;
+}
+
+.book-you .container-book-now-- .wrapper2-content .price-button .add-your-booking{
+    width: 380px;
+}
